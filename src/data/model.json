@@ -1,0 +1,251 @@
+{
+  "algorithm": "Ridge Regression (alpha=1.0, 80/20 train-test split, seed=42)",
+  "trainSize": 5285,
+  "testSize": 1322,
+  "metrics": {
+    "r2": 0.7697,
+    "mae": 0.45,
+    "rmse": 1.8
+  },
+  "intercept": 39.501299,
+  "numericWeights": {
+    "Hours_Studied": 0.293164,
+    "Attendance": 0.198853,
+    "Sleep_Hours": -0.01253,
+    "Previous_Scores": 0.049003,
+    "Tutoring_Sessions": 0.507678,
+    "Physical_Activity": 0.192425
+  },
+  "categoricalWeights": {
+    "Parental_Involvement": {
+      "High": 1.022937,
+      "Low": -0.977128,
+      "Medium": -0.045809
+    },
+    "Access_to_Resources": {
+      "High": 1.043414,
+      "Low": -1.055955,
+      "Medium": 0.012541
+    },
+    "Extracurricular_Activities": {
+      "No": -0.291524,
+      "Yes": 0.291524
+    },
+    "Motivation_Level": {
+      "High": 0.531873,
+      "Low": -0.51113,
+      "Medium": -0.020743
+    },
+    "Internet_Access": {
+      "No": -0.478693,
+      "Yes": 0.478693
+    },
+    "Family_Income": {
+      "High": 0.582236,
+      "Low": -0.525253,
+      "Medium": -0.056983
+    },
+    "Teacher_Quality": {
+      "High": 0.523502,
+      "Low": -0.491149,
+      "Medium": -0.032353
+    },
+    "School_Type": {
+      "Private": -0.008558,
+      "Public": 0.008558
+    },
+    "Peer_Influence": {
+      "Negative": -0.53912,
+      "Neutral": 0.02727,
+      "Positive": 0.51185
+    },
+    "Learning_Disabilities": {
+      "No": 0.428195,
+      "Yes": -0.428195
+    },
+    "Parental_Education_Level": {
+      "College": -0.018543,
+      "High School": -0.477221,
+      "Postgraduate": 0.495764
+    },
+    "Distance_from_Home": {
+      "Far": -0.390183,
+      "Moderate": -0.073088,
+      "Near": 0.463271
+    },
+    "Gender": {
+      "Female": 0.012853,
+      "Male": -0.012853
+    }
+  },
+  "baseline": {
+    "Hours_Studied": 20.0,
+    "Attendance": 80.0,
+    "Sleep_Hours": 7.0,
+    "Previous_Scores": 75.0,
+    "Tutoring_Sessions": 1.0,
+    "Physical_Activity": 3.0,
+    "Parental_Involvement": "Medium",
+    "Access_to_Resources": "Medium",
+    "Extracurricular_Activities": "Yes",
+    "Motivation_Level": "Medium",
+    "Internet_Access": "Yes",
+    "Family_Income": "Low",
+    "Teacher_Quality": "Medium",
+    "School_Type": "Public",
+    "Peer_Influence": "Positive",
+    "Learning_Disabilities": "No",
+    "Parental_Education_Level": "High School",
+    "Distance_from_Home": "Near",
+    "Gender": "Male"
+  },
+  "baselinePrediction": 67.03,
+  "categoryOptions": {
+    "Parental_Involvement": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Access_to_Resources": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Extracurricular_Activities": [
+      "No",
+      "Yes"
+    ],
+    "Motivation_Level": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Internet_Access": [
+      "No",
+      "Yes"
+    ],
+    "Family_Income": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Teacher_Quality": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "School_Type": [
+      "Public",
+      "Private"
+    ],
+    "Peer_Influence": [
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "Learning_Disabilities": [
+      "No",
+      "Yes"
+    ],
+    "Parental_Education_Level": [
+      "High School",
+      "College",
+      "Postgraduate"
+    ],
+    "Distance_from_Home": [
+      "Near",
+      "Moderate",
+      "Far"
+    ],
+    "Gender": [
+      "Male",
+      "Female"
+    ]
+  },
+  "presets": [
+    {
+      "id": "row-1",
+      "rowNumber": 1,
+      "label": "Siswa Median",
+      "description": "Baris #1 dari dataset (nilai aktual 67)",
+      "actualScore": 67,
+      "values": {
+        "Hours_Studied": 23.0,
+        "Attendance": 84.0,
+        "Sleep_Hours": 7.0,
+        "Previous_Scores": 73.0,
+        "Tutoring_Sessions": 0.0,
+        "Physical_Activity": 3.0,
+        "Parental_Involvement": "Low",
+        "Access_to_Resources": "High",
+        "Extracurricular_Activities": "No",
+        "Motivation_Level": "Low",
+        "Internet_Access": "Yes",
+        "Family_Income": "Low",
+        "Teacher_Quality": "Medium",
+        "School_Type": "Public",
+        "Peer_Influence": "Positive",
+        "Learning_Disabilities": "No",
+        "Parental_Education_Level": "High School",
+        "Distance_from_Home": "Near",
+        "Gender": "Male"
+      }
+    },
+    {
+      "id": "row-638",
+      "rowNumber": 638,
+      "label": "Siswa Berprestasi",
+      "description": "Baris #638 dari dataset (nilai aktual 80)",
+      "actualScore": 80,
+      "values": {
+        "Hours_Studied": 20.0,
+        "Attendance": 65.0,
+        "Sleep_Hours": 7.0,
+        "Previous_Scores": 62.0,
+        "Tutoring_Sessions": 0.0,
+        "Physical_Activity": 0.0,
+        "Parental_Involvement": "Medium",
+        "Access_to_Resources": "Low",
+        "Extracurricular_Activities": "Yes",
+        "Motivation_Level": "High",
+        "Internet_Access": "Yes",
+        "Family_Income": "Medium",
+        "Teacher_Quality": "Medium",
+        "School_Type": "Public",
+        "Peer_Influence": "Neutral",
+        "Learning_Disabilities": "Yes",
+        "Parental_Education_Level": "Postgraduate",
+        "Distance_from_Home": "Near",
+        "Gender": "Male"
+      }
+    },
+    {
+      "id": "row-284",
+      "rowNumber": 284,
+      "label": "Siswa Berisiko",
+      "description": "Baris #284 dari dataset (nilai aktual 59)",
+      "actualScore": 59,
+      "values": {
+        "Hours_Studied": 13.0,
+        "Attendance": 69.0,
+        "Sleep_Hours": 5.0,
+        "Previous_Scores": 68.0,
+        "Tutoring_Sessions": 0.0,
+        "Physical_Activity": 1.0,
+        "Parental_Involvement": "Medium",
+        "Access_to_Resources": "Low",
+        "Extracurricular_Activities": "Yes",
+        "Motivation_Level": "Low",
+        "Internet_Access": "Yes",
+        "Family_Income": "High",
+        "Teacher_Quality": "Medium",
+        "School_Type": "Public",
+        "Peer_Influence": "Positive",
+        "Learning_Disabilities": "Yes",
+        "Parental_Education_Level": "High School",
+        "Distance_from_Home": "Moderate",
+        "Gender": "Female"
+      }
+    }
+  ]
+}

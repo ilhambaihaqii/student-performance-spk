@@ -1,0 +1,1428 @@
+{
+  "rowCount": 6607,
+  "columnCount": 20,
+  "missingCounts": {
+    "Teacher_Quality": 78,
+    "Parental_Education_Level": 90,
+    "Distance_from_Home": 67
+  },
+  "numericStats": {
+    "Hours_Studied": {
+      "min": 1.0,
+      "max": 44.0,
+      "mean": 19.98,
+      "median": 20.0,
+      "std": 5.99,
+      "q25": 16.0,
+      "q75": 24.0
+    },
+    "Attendance": {
+      "min": 60.0,
+      "max": 100.0,
+      "mean": 79.98,
+      "median": 80.0,
+      "std": 11.55,
+      "q25": 70.0,
+      "q75": 90.0
+    },
+    "Sleep_Hours": {
+      "min": 4.0,
+      "max": 10.0,
+      "mean": 7.03,
+      "median": 7.0,
+      "std": 1.47,
+      "q25": 6.0,
+      "q75": 8.0
+    },
+    "Previous_Scores": {
+      "min": 50.0,
+      "max": 100.0,
+      "mean": 75.07,
+      "median": 75.0,
+      "std": 14.4,
+      "q25": 63.0,
+      "q75": 88.0
+    },
+    "Tutoring_Sessions": {
+      "min": 0.0,
+      "max": 8.0,
+      "mean": 1.49,
+      "median": 1.0,
+      "std": 1.23,
+      "q25": 1.0,
+      "q75": 2.0
+    },
+    "Physical_Activity": {
+      "min": 0.0,
+      "max": 6.0,
+      "mean": 2.97,
+      "median": 3.0,
+      "std": 1.03,
+      "q25": 2.0,
+      "q75": 4.0
+    },
+    "Exam_Score": {
+      "min": 55.0,
+      "max": 101.0,
+      "mean": 67.24,
+      "median": 67.0,
+      "std": 3.89,
+      "q25": 65.0,
+      "q75": 69.0
+    }
+  },
+  "correlations": [
+    {
+      "feature": "Attendance",
+      "r": 0.5811
+    },
+    {
+      "feature": "Hours_Studied",
+      "r": 0.4455
+    },
+    {
+      "feature": "Previous_Scores",
+      "r": 0.1751
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "r": 0.1565
+    },
+    {
+      "feature": "Physical_Activity",
+      "r": 0.0278
+    },
+    {
+      "feature": "Sleep_Hours",
+      "r": -0.017
+    }
+  ],
+  "scoreHistogram": [
+    {
+      "range": "55-56",
+      "start": 55,
+      "end": 56,
+      "count": 2
+    },
+    {
+      "range": "57-58",
+      "start": 57,
+      "end": 58,
+      "count": 26
+    },
+    {
+      "range": "59-60",
+      "start": 59,
+      "end": 60,
+      "count": 117
+    },
+    {
+      "range": "61-62",
+      "start": 61,
+      "end": 62,
+      "count": 435
+    },
+    {
+      "range": "63-64",
+      "start": 63,
+      "end": 64,
+      "count": 872
+    },
+    {
+      "range": "65-66",
+      "start": 65,
+      "end": 66,
+      "count": 1430
+    },
+    {
+      "range": "67-68",
+      "start": 67,
+      "end": 68,
+      "count": 1476
+    },
+    {
+      "range": "69-70",
+      "start": 69,
+      "end": 70,
+      "count": 1166
+    },
+    {
+      "range": "71-72",
+      "start": 71,
+      "end": 72,
+      "count": 712
+    },
+    {
+      "range": "73-74",
+      "start": 73,
+      "end": 74,
+      "count": 247
+    },
+    {
+      "range": "75-76",
+      "start": 75,
+      "end": 76,
+      "count": 64
+    },
+    {
+      "range": "77-78",
+      "start": 77,
+      "end": 78,
+      "count": 9
+    },
+    {
+      "range": "79-80",
+      "start": 79,
+      "end": 80,
+      "count": 8
+    },
+    {
+      "range": "81-82",
+      "start": 81,
+      "end": 82,
+      "count": 4
+    },
+    {
+      "range": "83-84",
+      "start": 83,
+      "end": 84,
+      "count": 4
+    },
+    {
+      "range": "85-86",
+      "start": 85,
+      "end": 86,
+      "count": 5
+    },
+    {
+      "range": "87-88",
+      "start": 87,
+      "end": 88,
+      "count": 5
+    },
+    {
+      "range": "89-90",
+      "start": 89,
+      "end": 90,
+      "count": 3
+    },
+    {
+      "range": "91-92",
+      "start": 91,
+      "end": 92,
+      "count": 3
+    },
+    {
+      "range": "93-94",
+      "start": 93,
+      "end": 94,
+      "count": 6
+    },
+    {
+      "range": "95-96",
+      "start": 95,
+      "end": 96,
+      "count": 3
+    },
+    {
+      "range": "97-98",
+      "start": 97,
+      "end": 98,
+      "count": 6
+    },
+    {
+      "range": "99-100",
+      "start": 99,
+      "end": 100,
+      "count": 4
+    }
+  ],
+  "scoreDistribution": [
+    {
+      "score": 55,
+      "count": 1
+    },
+    {
+      "score": 56,
+      "count": 1
+    },
+    {
+      "score": 57,
+      "count": 4
+    },
+    {
+      "score": 58,
+      "count": 22
+    },
+    {
+      "score": 59,
+      "count": 40
+    },
+    {
+      "score": 60,
+      "count": 77
+    },
+    {
+      "score": 61,
+      "count": 171
+    },
+    {
+      "score": 62,
+      "count": 264
+    },
+    {
+      "score": 63,
+      "count": 371
+    },
+    {
+      "score": 64,
+      "count": 501
+    },
+    {
+      "score": 65,
+      "count": 679
+    },
+    {
+      "score": 66,
+      "count": 751
+    },
+    {
+      "score": 67,
+      "count": 717
+    },
+    {
+      "score": 68,
+      "count": 759
+    },
+    {
+      "score": 69,
+      "count": 624
+    },
+    {
+      "score": 70,
+      "count": 542
+    },
+    {
+      "score": 71,
+      "count": 408
+    },
+    {
+      "score": 72,
+      "count": 304
+    },
+    {
+      "score": 73,
+      "count": 141
+    },
+    {
+      "score": 74,
+      "count": 106
+    },
+    {
+      "score": 75,
+      "count": 48
+    },
+    {
+      "score": 76,
+      "count": 16
+    },
+    {
+      "score": 77,
+      "count": 5
+    },
+    {
+      "score": 78,
+      "count": 4
+    },
+    {
+      "score": 79,
+      "count": 3
+    },
+    {
+      "score": 80,
+      "count": 5
+    },
+    {
+      "score": 82,
+      "count": 4
+    },
+    {
+      "score": 83,
+      "count": 1
+    },
+    {
+      "score": 84,
+      "count": 3
+    },
+    {
+      "score": 85,
+      "count": 1
+    },
+    {
+      "score": 86,
+      "count": 4
+    },
+    {
+      "score": 87,
+      "count": 2
+    },
+    {
+      "score": 88,
+      "count": 3
+    },
+    {
+      "score": 89,
+      "count": 3
+    },
+    {
+      "score": 91,
+      "count": 1
+    },
+    {
+      "score": 92,
+      "count": 2
+    },
+    {
+      "score": 93,
+      "count": 2
+    },
+    {
+      "score": 94,
+      "count": 4
+    },
+    {
+      "score": 95,
+      "count": 2
+    },
+    {
+      "score": 96,
+      "count": 1
+    },
+    {
+      "score": 97,
+      "count": 3
+    },
+    {
+      "score": 98,
+      "count": 3
+    },
+    {
+      "score": 99,
+      "count": 2
+    },
+    {
+      "score": 100,
+      "count": 1
+    },
+    {
+      "score": 101,
+      "count": 1
+    }
+  ],
+  "numericTrends": {
+    "Hours_Studied": [
+      {
+        "x": 2.0,
+        "meanScore": 63.0,
+        "count": 6
+      },
+      {
+        "x": 3.0,
+        "meanScore": 61.33,
+        "count": 12
+      },
+      {
+        "x": 4.0,
+        "meanScore": 61.65,
+        "count": 17
+      },
+      {
+        "x": 5.0,
+        "meanScore": 62.86,
+        "count": 21
+      },
+      {
+        "x": 6.0,
+        "meanScore": 63.47,
+        "count": 17
+      },
+      {
+        "x": 7.0,
+        "meanScore": 64.35,
+        "count": 51
+      },
+      {
+        "x": 8.0,
+        "meanScore": 64.16,
+        "count": 58
+      },
+      {
+        "x": 9.0,
+        "meanScore": 64.16,
+        "count": 86
+      },
+      {
+        "x": 10.0,
+        "meanScore": 64.39,
+        "count": 94
+      },
+      {
+        "x": 11.0,
+        "meanScore": 64.98,
+        "count": 146
+      },
+      {
+        "x": 12.0,
+        "meanScore": 64.77,
+        "count": 192
+      },
+      {
+        "x": 13.0,
+        "meanScore": 64.72,
+        "count": 218
+      },
+      {
+        "x": 14.0,
+        "meanScore": 65.58,
+        "count": 269
+      },
+      {
+        "x": 15.0,
+        "meanScore": 65.59,
+        "count": 315
+      },
+      {
+        "x": 16.0,
+        "meanScore": 66.18,
+        "count": 351
+      },
+      {
+        "x": 17.0,
+        "meanScore": 66.33,
+        "count": 381
+      },
+      {
+        "x": 18.0,
+        "meanScore": 67.04,
+        "count": 401
+      },
+      {
+        "x": 19.0,
+        "meanScore": 66.96,
+        "count": 441
+      },
+      {
+        "x": 20.0,
+        "meanScore": 66.95,
+        "count": 465
+      },
+      {
+        "x": 21.0,
+        "meanScore": 67.68,
+        "count": 431
+      },
+      {
+        "x": 22.0,
+        "meanScore": 67.48,
+        "count": 402
+      },
+      {
+        "x": 23.0,
+        "meanScore": 68.18,
+        "count": 411
+      },
+      {
+        "x": 24.0,
+        "meanScore": 68.19,
+        "count": 357
+      },
+      {
+        "x": 25.0,
+        "meanScore": 68.85,
+        "count": 289
+      },
+      {
+        "x": 26.0,
+        "meanScore": 68.67,
+        "count": 263
+      },
+      {
+        "x": 27.0,
+        "meanScore": 69.46,
+        "count": 229
+      },
+      {
+        "x": 28.0,
+        "meanScore": 69.61,
+        "count": 171
+      },
+      {
+        "x": 29.0,
+        "meanScore": 70.28,
+        "count": 134
+      },
+      {
+        "x": 30.0,
+        "meanScore": 70.62,
+        "count": 123
+      },
+      {
+        "x": 31.0,
+        "meanScore": 70.69,
+        "count": 77
+      },
+      {
+        "x": 32.0,
+        "meanScore": 70.94,
+        "count": 54
+      },
+      {
+        "x": 33.0,
+        "meanScore": 70.03,
+        "count": 40
+      },
+      {
+        "x": 34.0,
+        "meanScore": 70.72,
+        "count": 29
+      },
+      {
+        "x": 35.0,
+        "meanScore": 71.8,
+        "count": 20
+      },
+      {
+        "x": 36.0,
+        "meanScore": 71.18,
+        "count": 11
+      },
+      {
+        "x": 37.0,
+        "meanScore": 73.33,
+        "count": 6
+      },
+      {
+        "x": 38.0,
+        "meanScore": 72.71,
+        "count": 7
+      },
+      {
+        "x": 39.0,
+        "meanScore": 74.71,
+        "count": 7
+      }
+    ],
+    "Attendance": [
+      {
+        "x": 60.0,
+        "meanScore": 62.41,
+        "count": 87
+      },
+      {
+        "x": 61.0,
+        "meanScore": 63.38,
+        "count": 164
+      },
+      {
+        "x": 62.0,
+        "meanScore": 63.76,
+        "count": 152
+      },
+      {
+        "x": 63.0,
+        "meanScore": 64.36,
+        "count": 155
+      },
+      {
+        "x": 64.0,
+        "meanScore": 63.88,
+        "count": 182
+      },
+      {
+        "x": 65.0,
+        "meanScore": 63.91,
+        "count": 158
+      },
+      {
+        "x": 66.0,
+        "meanScore": 64.54,
+        "count": 145
+      },
+      {
+        "x": 67.0,
+        "meanScore": 64.63,
+        "count": 190
+      },
+      {
+        "x": 68.0,
+        "meanScore": 65.15,
+        "count": 170
+      },
+      {
+        "x": 69.0,
+        "meanScore": 65.12,
+        "count": 170
+      },
+      {
+        "x": 70.0,
+        "meanScore": 65.53,
+        "count": 161
+      },
+      {
+        "x": 71.0,
+        "meanScore": 65.61,
+        "count": 162
+      },
+      {
+        "x": 72.0,
+        "meanScore": 65.69,
+        "count": 167
+      },
+      {
+        "x": 73.0,
+        "meanScore": 65.95,
+        "count": 168
+      },
+      {
+        "x": 74.0,
+        "meanScore": 66.27,
+        "count": 165
+      },
+      {
+        "x": 75.0,
+        "meanScore": 66.29,
+        "count": 149
+      },
+      {
+        "x": 76.0,
+        "meanScore": 66.89,
+        "count": 185
+      },
+      {
+        "x": 77.0,
+        "meanScore": 66.67,
+        "count": 184
+      },
+      {
+        "x": 78.0,
+        "meanScore": 66.89,
+        "count": 165
+      },
+      {
+        "x": 79.0,
+        "meanScore": 66.83,
+        "count": 175
+      },
+      {
+        "x": 80.0,
+        "meanScore": 67.09,
+        "count": 169
+      },
+      {
+        "x": 81.0,
+        "meanScore": 67.23,
+        "count": 168
+      },
+      {
+        "x": 82.0,
+        "meanScore": 67.34,
+        "count": 173
+      },
+      {
+        "x": 83.0,
+        "meanScore": 67.97,
+        "count": 157
+      },
+      {
+        "x": 84.0,
+        "meanScore": 67.74,
+        "count": 175
+      },
+      {
+        "x": 85.0,
+        "meanScore": 67.88,
+        "count": 146
+      },
+      {
+        "x": 86.0,
+        "meanScore": 68.66,
+        "count": 151
+      },
+      {
+        "x": 87.0,
+        "meanScore": 68.74,
+        "count": 151
+      },
+      {
+        "x": 88.0,
+        "meanScore": 68.91,
+        "count": 155
+      },
+      {
+        "x": 89.0,
+        "meanScore": 69.1,
+        "count": 162
+      },
+      {
+        "x": 90.0,
+        "meanScore": 70.01,
+        "count": 156
+      },
+      {
+        "x": 91.0,
+        "meanScore": 69.42,
+        "count": 175
+      },
+      {
+        "x": 92.0,
+        "meanScore": 69.73,
+        "count": 154
+      },
+      {
+        "x": 93.0,
+        "meanScore": 69.82,
+        "count": 167
+      },
+      {
+        "x": 94.0,
+        "meanScore": 69.59,
+        "count": 180
+      },
+      {
+        "x": 95.0,
+        "meanScore": 70.07,
+        "count": 163
+      },
+      {
+        "x": 96.0,
+        "meanScore": 70.57,
+        "count": 168
+      },
+      {
+        "x": 97.0,
+        "meanScore": 70.38,
+        "count": 161
+      },
+      {
+        "x": 98.0,
+        "meanScore": 70.68,
+        "count": 187
+      },
+      {
+        "x": 99.0,
+        "meanScore": 70.89,
+        "count": 154
+      },
+      {
+        "x": 100.0,
+        "meanScore": 70.77,
+        "count": 81
+      }
+    ],
+    "Sleep_Hours": [
+      {
+        "x": 4.0,
+        "meanScore": 67.63,
+        "count": 309
+      },
+      {
+        "x": 5.0,
+        "meanScore": 67.3,
+        "count": 695
+      },
+      {
+        "x": 6.0,
+        "meanScore": 67.19,
+        "count": 1376
+      },
+      {
+        "x": 7.0,
+        "meanScore": 67.24,
+        "count": 1741
+      },
+      {
+        "x": 8.0,
+        "meanScore": 67.22,
+        "count": 1399
+      },
+      {
+        "x": 9.0,
+        "meanScore": 67.15,
+        "count": 775
+      },
+      {
+        "x": 10.0,
+        "meanScore": 67.14,
+        "count": 312
+      }
+    ],
+    "Previous_Scores": [
+      {
+        "x": 50.0,
+        "meanScore": 65.52,
+        "count": 62
+      },
+      {
+        "x": 51.0,
+        "meanScore": 65.91,
+        "count": 126
+      },
+      {
+        "x": 52.0,
+        "meanScore": 66.88,
+        "count": 136
+      },
+      {
+        "x": 53.0,
+        "meanScore": 66.27,
+        "count": 144
+      },
+      {
+        "x": 54.0,
+        "meanScore": 66.22,
+        "count": 136
+      },
+      {
+        "x": 55.0,
+        "meanScore": 66.1,
+        "count": 124
+      },
+      {
+        "x": 56.0,
+        "meanScore": 66.42,
+        "count": 120
+      },
+      {
+        "x": 57.0,
+        "meanScore": 66.87,
+        "count": 125
+      },
+      {
+        "x": 58.0,
+        "meanScore": 66.64,
+        "count": 120
+      },
+      {
+        "x": 59.0,
+        "meanScore": 66.63,
+        "count": 142
+      },
+      {
+        "x": 60.0,
+        "meanScore": 66.72,
+        "count": 121
+      },
+      {
+        "x": 61.0,
+        "meanScore": 66.79,
+        "count": 123
+      },
+      {
+        "x": 62.0,
+        "meanScore": 66.39,
+        "count": 124
+      },
+      {
+        "x": 63.0,
+        "meanScore": 66.27,
+        "count": 135
+      },
+      {
+        "x": 64.0,
+        "meanScore": 66.47,
+        "count": 132
+      },
+      {
+        "x": 65.0,
+        "meanScore": 66.24,
+        "count": 136
+      },
+      {
+        "x": 66.0,
+        "meanScore": 66.95,
+        "count": 165
+      },
+      {
+        "x": 67.0,
+        "meanScore": 66.78,
+        "count": 134
+      },
+      {
+        "x": 68.0,
+        "meanScore": 66.92,
+        "count": 132
+      },
+      {
+        "x": 69.0,
+        "meanScore": 67.26,
+        "count": 129
+      },
+      {
+        "x": 70.0,
+        "meanScore": 66.87,
+        "count": 136
+      },
+      {
+        "x": 71.0,
+        "meanScore": 66.78,
+        "count": 146
+      },
+      {
+        "x": 72.0,
+        "meanScore": 67.15,
+        "count": 120
+      },
+      {
+        "x": 73.0,
+        "meanScore": 66.91,
+        "count": 138
+      },
+      {
+        "x": 74.0,
+        "meanScore": 66.93,
+        "count": 134
+      },
+      {
+        "x": 75.0,
+        "meanScore": 67.2,
+        "count": 132
+      },
+      {
+        "x": 76.0,
+        "meanScore": 67.96,
+        "count": 140
+      },
+      {
+        "x": 77.0,
+        "meanScore": 67.68,
+        "count": 122
+      },
+      {
+        "x": 78.0,
+        "meanScore": 67.08,
+        "count": 130
+      },
+      {
+        "x": 79.0,
+        "meanScore": 67.25,
+        "count": 128
+      },
+      {
+        "x": 80.0,
+        "meanScore": 67.36,
+        "count": 133
+      },
+      {
+        "x": 81.0,
+        "meanScore": 67.1,
+        "count": 124
+      },
+      {
+        "x": 82.0,
+        "meanScore": 67.09,
+        "count": 141
+      },
+      {
+        "x": 83.0,
+        "meanScore": 67.26,
+        "count": 125
+      },
+      {
+        "x": 84.0,
+        "meanScore": 67.9,
+        "count": 121
+      },
+      {
+        "x": 85.0,
+        "meanScore": 67.27,
+        "count": 150
+      },
+      {
+        "x": 86.0,
+        "meanScore": 67.8,
+        "count": 137
+      },
+      {
+        "x": 87.0,
+        "meanScore": 67.71,
+        "count": 124
+      },
+      {
+        "x": 88.0,
+        "meanScore": 68.04,
+        "count": 139
+      },
+      {
+        "x": 89.0,
+        "meanScore": 67.69,
+        "count": 130
+      },
+      {
+        "x": 90.0,
+        "meanScore": 68.12,
+        "count": 123
+      },
+      {
+        "x": 91.0,
+        "meanScore": 68.29,
+        "count": 136
+      },
+      {
+        "x": 92.0,
+        "meanScore": 67.93,
+        "count": 126
+      },
+      {
+        "x": 93.0,
+        "meanScore": 68.68,
+        "count": 129
+      },
+      {
+        "x": 94.0,
+        "meanScore": 68.32,
+        "count": 155
+      },
+      {
+        "x": 95.0,
+        "meanScore": 68.63,
+        "count": 129
+      },
+      {
+        "x": 96.0,
+        "meanScore": 68.61,
+        "count": 153
+      },
+      {
+        "x": 97.0,
+        "meanScore": 68.5,
+        "count": 115
+      },
+      {
+        "x": 98.0,
+        "meanScore": 67.87,
+        "count": 131
+      },
+      {
+        "x": 99.0,
+        "meanScore": 67.98,
+        "count": 125
+      },
+      {
+        "x": 100.0,
+        "meanScore": 68.39,
+        "count": 69
+      }
+    ],
+    "Tutoring_Sessions": [
+      {
+        "x": 0.0,
+        "meanScore": 66.49,
+        "count": 1513
+      },
+      {
+        "x": 1.0,
+        "meanScore": 66.98,
+        "count": 2179
+      },
+      {
+        "x": 2.0,
+        "meanScore": 67.57,
+        "count": 1649
+      },
+      {
+        "x": 3.0,
+        "meanScore": 67.89,
+        "count": 836
+      },
+      {
+        "x": 4.0,
+        "meanScore": 68.23,
+        "count": 301
+      },
+      {
+        "x": 5.0,
+        "meanScore": 69.07,
+        "count": 103
+      },
+      {
+        "x": 6.0,
+        "meanScore": 71.67,
+        "count": 18
+      },
+      {
+        "x": 7.0,
+        "meanScore": 69.86,
+        "count": 7
+      }
+    ],
+    "Physical_Activity": [
+      {
+        "x": 0.0,
+        "meanScore": 67.52,
+        "count": 46
+      },
+      {
+        "x": 1.0,
+        "meanScore": 66.97,
+        "count": 421
+      },
+      {
+        "x": 2.0,
+        "meanScore": 67.19,
+        "count": 1627
+      },
+      {
+        "x": 3.0,
+        "meanScore": 67.2,
+        "count": 2545
+      },
+      {
+        "x": 4.0,
+        "meanScore": 67.31,
+        "count": 1575
+      },
+      {
+        "x": 5.0,
+        "meanScore": 67.6,
+        "count": 361
+      },
+      {
+        "x": 6.0,
+        "meanScore": 68.09,
+        "count": 32
+      }
+    ]
+  },
+  "categoricalBreakdowns": {
+    "Parental_Involvement": [
+      {
+        "category": "High",
+        "meanScore": 68.09,
+        "medianScore": 68.0,
+        "count": 1908
+      },
+      {
+        "category": "Medium",
+        "meanScore": 67.1,
+        "medianScore": 67.0,
+        "count": 3362
+      },
+      {
+        "category": "Low",
+        "meanScore": 66.36,
+        "medianScore": 66.0,
+        "count": 1337
+      }
+    ],
+    "Access_to_Resources": [
+      {
+        "category": "High",
+        "meanScore": 68.09,
+        "medianScore": 68.0,
+        "count": 1975
+      },
+      {
+        "category": "Medium",
+        "meanScore": 67.13,
+        "medianScore": 67.0,
+        "count": 3319
+      },
+      {
+        "category": "Low",
+        "meanScore": 66.2,
+        "medianScore": 66.0,
+        "count": 1313
+      }
+    ],
+    "Extracurricular_Activities": [
+      {
+        "category": "Yes",
+        "meanScore": 67.44,
+        "medianScore": 67.0,
+        "count": 3938
+      },
+      {
+        "category": "No",
+        "meanScore": 66.93,
+        "medianScore": 67.0,
+        "count": 2669
+      }
+    ],
+    "Motivation_Level": [
+      {
+        "category": "High",
+        "meanScore": 67.7,
+        "medianScore": 67.0,
+        "count": 1319
+      },
+      {
+        "category": "Medium",
+        "meanScore": 67.33,
+        "medianScore": 67.0,
+        "count": 3351
+      },
+      {
+        "category": "Low",
+        "meanScore": 66.75,
+        "medianScore": 67.0,
+        "count": 1937
+      }
+    ],
+    "Internet_Access": [
+      {
+        "category": "Yes",
+        "meanScore": 67.29,
+        "medianScore": 67.0,
+        "count": 6108
+      },
+      {
+        "category": "No",
+        "meanScore": 66.54,
+        "medianScore": 66.0,
+        "count": 499
+      }
+    ],
+    "Family_Income": [
+      {
+        "category": "High",
+        "meanScore": 67.84,
+        "medianScore": 68.0,
+        "count": 1269
+      },
+      {
+        "category": "Medium",
+        "meanScore": 67.33,
+        "medianScore": 67.0,
+        "count": 2666
+      },
+      {
+        "category": "Low",
+        "meanScore": 66.85,
+        "medianScore": 67.0,
+        "count": 2672
+      }
+    ],
+    "Teacher_Quality": [
+      {
+        "category": "High",
+        "meanScore": 67.68,
+        "medianScore": 68.0,
+        "count": 1947
+      },
+      {
+        "category": "Medium",
+        "meanScore": 67.11,
+        "medianScore": 67.0,
+        "count": 3925
+      },
+      {
+        "category": "Low",
+        "meanScore": 66.75,
+        "medianScore": 67.0,
+        "count": 657
+      }
+    ],
+    "School_Type": [
+      {
+        "category": "Private",
+        "meanScore": 67.29,
+        "medianScore": 67.0,
+        "count": 2009
+      },
+      {
+        "category": "Public",
+        "meanScore": 67.21,
+        "medianScore": 67.0,
+        "count": 4598
+      }
+    ],
+    "Peer_Influence": [
+      {
+        "category": "Positive",
+        "meanScore": 67.62,
+        "medianScore": 67.0,
+        "count": 2638
+      },
+      {
+        "category": "Neutral",
+        "meanScore": 67.2,
+        "medianScore": 67.0,
+        "count": 2592
+      },
+      {
+        "category": "Negative",
+        "meanScore": 66.56,
+        "medianScore": 66.0,
+        "count": 1377
+      }
+    ],
+    "Learning_Disabilities": [
+      {
+        "category": "No",
+        "meanScore": 67.35,
+        "medianScore": 67.0,
+        "count": 5912
+      },
+      {
+        "category": "Yes",
+        "meanScore": 66.27,
+        "medianScore": 66.0,
+        "count": 695
+      }
+    ],
+    "Parental_Education_Level": [
+      {
+        "category": "Postgraduate",
+        "meanScore": 67.97,
+        "medianScore": 68.0,
+        "count": 1305
+      },
+      {
+        "category": "College",
+        "meanScore": 67.32,
+        "medianScore": 67.0,
+        "count": 1989
+      },
+      {
+        "category": "High School",
+        "meanScore": 66.89,
+        "medianScore": 67.0,
+        "count": 3223
+      }
+    ],
+    "Distance_from_Home": [
+      {
+        "category": "Near",
+        "meanScore": 67.51,
+        "medianScore": 67.0,
+        "count": 3884
+      },
+      {
+        "category": "Moderate",
+        "meanScore": 66.98,
+        "medianScore": 67.0,
+        "count": 1998
+      },
+      {
+        "category": "Far",
+        "meanScore": 66.46,
+        "medianScore": 66.0,
+        "count": 658
+      }
+    ],
+    "Gender": [
+      {
+        "category": "Female",
+        "meanScore": 67.24,
+        "medianScore": 67.0,
+        "count": 2793
+      },
+      {
+        "category": "Male",
+        "meanScore": 67.23,
+        "medianScore": 67.0,
+        "count": 3814
+      }
+    ]
+  }
+}

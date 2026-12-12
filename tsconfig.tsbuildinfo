@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/analysisview.tsx","./src/components/dataexplorerview.tsx","./src/components/simulatorview.tsx","./src/components/spkview.tsx","./src/utils/predictor.ts","./src/utils/spkengine.ts"],"version":"5.9.3"}
